@@ -7,6 +7,7 @@ appears on the Teaching & lectures page.
 lectures/
   com700/   COM 700 Advanced Algorithm Design and Analysis (Ph.D.)
   cs4311/   CS 4311 Advanced Programming
+  cs4211/   CS 4211 Modeling and Simulation
 ```
 
 To add a file, copy it into the course folder and add a line such as:

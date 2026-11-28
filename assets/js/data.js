@@ -29,12 +29,17 @@ window.SITE = {
     phoneOffice: "+966 11 588 8379",
     office: "Office B304, College of Computer Engineering & Sciences",
     /* Portrait: put a photo at assets/img/portrait.jpg and set this to "assets/img/portrait.jpg". */
-    photo: "",
+    photo: "assets/img/portrait.jpg",
+    /* Research profiles. Citations and h-index as reported by each database (update metricsDate when you change them). */
+    metricsDate: "November 2026",
     links: [
-      { label: "ORCID", url: "https://orcid.org/0000-0002-4450-2585", note: "0000-0002-4450-2585" },
-      { label: "PSAU research portal", url: "https://psau.sa.elsevierpure.com/en/persons/mohamed-osman-ali-hegazi-2", note: "Elsevier Pure profile" },
-      { label: "PSAU faculty page", url: "https://faculty.psau.edu.sa/m.hegazi", note: "University directory" },
-      { label: "CSAuthors", url: "https://www.csauthors.net/mohamed-osman-ali-hegazi/", note: "Computer science author index" }
+      { label: "Google Scholar", url: "https://scholar.google.com/citations?user=-0_5VzcAAAAJ&hl=en", id: "-0_5VzcAAAAJ" },
+      { label: "Web of Science", url: "https://www.webofscience.com/wos/author/record/H-5931-2013", id: "ResearcherID H-5931-2013", citations: 207, h: 8 },
+      { label: "Scopus", url: "https://www.scopus.com/authid/detail.uri?authorId=57190255769", id: "Author ID 57190255769", citations: 182, h: 4 },
+      { label: "ORCID", url: "https://orcid.org/0000-0002-4450-2585", id: "0000-0002-4450-2585" },
+      { label: "SciProfiles", url: "https://sciprofiles.com/profile/149078", id: "149078" },
+      { label: "PSAU research portal", url: "https://psau.sa.elsevierpure.com/en/persons/mohamed-osman-ali-hegazi-2", id: "Elsevier Pure" },
+      { label: "PSAU faculty page", url: "https://faculty.psau.edu.sa/m.hegazi", id: "University directory" }
     ]
   },
 
@@ -280,7 +285,38 @@ window.SITE = {
         { label: "Lab examples and exercises", url: "lectures/cs4311/lab-examples-and-exercises.pdf", kind: "PDF, 3 pages" },
         { label: "Course project guidelines", url: "lectures/cs4311/project-guidelines-1448.pdf", kind: "PDF, 1 page" }
       ],
-      note: "Chapter slides follow the course textbook (Deitel & Deitel, Java How to Program, Pearson) and are shared with enrolled students." }
+      note: "Chapter slides follow the course textbook (Deitel & Deitel, Java How to Program, Pearson) and are shared with enrolled students." },
+    { code: "CS 4211", title: "Modeling and Simulation",
+      level: "B.Sc. Computer Science, with laboratory", term: "",
+      summary: "Discrete-event simulation of queuing and inventory systems, Monte Carlo methods, random-number generation and testing, and input and output data analysis, with hands-on modelling in Arena and Excel.",
+      topics: [
+        "Introduction: definition, brief history, applications, advantages and disadvantages of simulation; simulation software",
+        "Discrete-event simulation: single-server and multiple-server queuing systems",
+        "Simulation of inventory systems, including the newspaper seller's problem",
+        "Monte Carlo simulation and Monte Carlo integration",
+        "Random numbers: generation and statistical testing",
+        "Simulation input and output data analysis",
+        "Laboratory: building and analysing models in Arena"
+      ],
+      materials: [
+        { label: "Lecture 1: Introduction and course outline", url: "lectures/cs4211/lecture01-introduction.pdf", kind: "Slides, PDF, 22 pages" },
+        { label: "Lecture 2: Simulation of queuing systems", url: "lectures/cs4211/lecture02-queuing-systems.pdf", kind: "Slides, PDF, 14 pages" },
+        { label: "Lecture 3: Single-server queue (grocery store example)", url: "lectures/cs4211/lecture03-single-server-queue.pdf", kind: "Slides, PDF, 11 pages" },
+        { label: "Lecture 4: Multiple-server queue (bank with two tellers)", url: "lectures/cs4211/lecture04-multi-server-queue.pdf", kind: "Slides, PDF, 5 pages" },
+        { label: "Lecture 4: Worked solution", url: "lectures/cs4211/lecture04-multi-server-queue-solution.pdf", kind: "PDF, 5 pages" },
+        { label: "Lecture 5: Simulation of inventory systems", url: "lectures/cs4211/lecture05-inventory-systems.pdf", kind: "Slides, PDF, 6 pages" },
+        { label: "Lecture 6: The newspaper seller's problem", url: "lectures/cs4211/lecture06-newspaper-seller.pdf", kind: "Slides, PDF, 4 pages" },
+        { label: "Lecture 7: Monte Carlo simulation", url: "lectures/cs4211/lecture07-monte-carlo.pdf", kind: "Slides, PDF, 16 pages" },
+        { label: "Lecture 8: Estimating integrals with Monte Carlo", url: "lectures/cs4211/lecture08-monte-carlo-integration.pdf", kind: "Slides, PDF, 9 pages" },
+        { label: "Lecture 9: Random numbers", url: "lectures/cs4211/lecture09-random-numbers.pdf", kind: "Slides, PDF, 23 pages" },
+        { label: "Lecture 10: Testing random numbers", url: "lectures/cs4211/lecture10-testing-random-numbers.pdf", kind: "Slides, PDF, 25 pages" },
+        { label: "Lecture 11: Input and output data analysis", url: "lectures/cs4211/lecture11-input-output-analysis.pdf", kind: "Slides, PDF, 17 pages" },
+        { label: "Lab manual", url: "lectures/cs4211/CS4211-lab-manual.pdf", kind: "PDF, 14 pages" },
+        { label: "Arena practical exercises", url: "lectures/cs4211/arena-practical-exercises.pdf", kind: "PDF, 4 pages" },
+        { label: "Workbook: integration by rectangles vs Monte Carlo", url: "lectures/cs4211/integration-rectangles-vs-monte-carlo.xlsx", kind: "Excel workbook" },
+        { label: "Workbook: Monte Carlo integration", url: "lectures/cs4211/integration-monte-carlo.xlsx", kind: "Excel workbook" }
+      ],
+      note: "Arena software guides are available from Rockwell Automation and through the department lab." }
   ],
 
   coursesPG: [
@@ -295,7 +331,7 @@ window.SITE = {
 
   coursesUG: [
     { course: "Advanced Programming (CS 4311)", where: "Prince Sattam bin Abdulaziz University" },
-    { course: "Modeling and Simulation", where: "Prince Sattam bin Abdulaziz University" },
+    { course: "Modeling and Simulation (CS 4211)", where: "Prince Sattam bin Abdulaziz University" },
     { course: "Database Principles & Concepts", where: "University of Hail; Arab Open University; Sohar University; Sudan Open University; Alzaiem Alazhari University; PSAU" },
     { course: "Operating Systems Concepts and Design", where: "International University of Africa; Neelain University; University of Hail; Arab Open University; PSAU" },
     { course: "Artificial Intelligence", where: "University of Khartoum; International University of Africa; University of Hail; PSAU" },
@@ -399,6 +435,7 @@ window.SITE = {
   ],
 
   events: [
+    { name: "Invited discussion session “Scientific publishing: obstacles and solutions”, Deanship of Graduate Studies and Scientific Research, Imam Abdulrahman Bin Faisal University (College of Science and Humanities, Jubail), online", date: "Feb. 2021", role: "Invited speaker" },
     { name: "Fifth International e-Learning Conference (ECONF 2015), University of Bahrain", date: "Oct. 2015", role: "Scientific committee member, reviewer and presenter" },
     { name: "Fourth International e-Learning Conference (ECONF 2013), University of Bahrain", date: "May 2013", role: "Scientific committee member, reviewer and presenter" },
     { name: "Second Workshop on e-Learning, Ministry of Higher Education, Sudan", date: "Apr. 2013", role: "Keynote speaker and steering committee member" },
@@ -415,6 +452,14 @@ window.SITE = {
     { name: "Workshop for computerizing the work of the Deputy for Teachers' Colleges, Ministry of Education, Riyadh", date: "Jan. 2002", role: "Member" },
     { name: "National Information Network Conference, Khartoum", date: "Apr. 1994", role: "Presenter" },
     { name: "Workshops for the Information Network in Sudan, National Committee for Information Network", date: "1992", role: "Member" }
+  ],
+
+  /* Photos shown on the Experience page (files in assets/img/gallery/). */
+  gallery: [
+    { src: "assets/img/gallery/forum-panel.jpg", caption: "Panel session at the Scientific Forum, Deanship of Student Affairs, Prince Sattam bin Abdulaziz University" },
+    { src: "assets/img/gallery/honouring-ceremony.jpg", caption: "Annual honouring ceremony “Giving and Loyalty 2”, Prince Sattam bin Abdulaziz University" },
+    { src: "assets/img/gallery/honouring-group.jpg", caption: "Honourees at the annual honouring ceremony “Giving and Loyalty 2”" },
+    { src: "assets/img/gallery/talk-scientific-publishing.jpg", caption: "Announcement of the invited session “Scientific publishing: obstacles and solutions”, Imam Abdulrahman Bin Faisal University, February 2021" }
   ],
 
   systems: [

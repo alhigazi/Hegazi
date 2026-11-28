@@ -333,6 +333,18 @@ td .sub { display: block; color: var(--slate); font-size: 0.92rem; }
 .materials .kind { display: block; color: var(--slate); font-size: 0.84rem; }
 .course .mat-note { font-family: var(--sans); font-size: 0.86rem; color: var(--slate); margin: 0.9rem 0 0; }
 
+/* ---------- Metrics table ---------- */
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.metric-note { font-family: var(--sans); font-size: 0.88rem; color: var(--slate); margin-top: 0.75rem; }
+
+/* ---------- Gallery ---------- */
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 4vw, 3rem); }
+.gallery figure { margin: 0; }
+.gallery img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 4px; background: var(--tint); }
+.gallery a:focus-visible img { outline: 3px solid var(--gold); outline-offset: 2px; }
+.gallery figcaption { font-family: var(--sans); font-size: 0.9rem; color: var(--slate); margin-top: 0.6rem; line-height: 1.45; }
+@media (max-width: 640px) { .gallery { grid-template-columns: 1fr; } }
+
 /* ---------- Consultation ---------- */
 .services { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem clamp(2rem, 5vw, 4rem); }
 .services li { border-top: 2px solid var(--teal); padding-top: 0.9rem; }
@@ -340,7 +352,7 @@ td .sub { display: block; color: var(--slate); font-size: 0.92rem; }
 @media (max-width: 720px) { .services { grid-template-columns: 1fr; } }
 
 /* ---------- Portrait ---------- */
-.portrait { display: block; width: 100%; max-width: 300px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; margin-bottom: 1.5rem; background: var(--tint); }
+.portrait { display: block; width: 100%; max-width: 240px; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 4px; margin-bottom: 1.5rem; background: var(--tint); }
 
 /* ---------- Quote ---------- */
 .philosophy { margin: 0; padding: 0 0 0 1.5rem; border-left: 3px solid var(--gold); }

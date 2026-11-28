@@ -320,10 +320,19 @@
     }
     var pr = byId("profiles");
     if (pr) {
-      pr.innerHTML = S.person.links.map(function (l) {
-        return '<li><a href="' + esc(l.url) + '" rel="noopener">' + esc(l.label) + '</a> <span class="muted">' + esc(l.note) + "</span></li>";
+      pr.innerHTML = S.person.links.filter(function (l) { return l.citations != null; }).map(function (l) {
+        return '<tr><td><a href="' + esc(l.url) + '" rel="noopener">' + esc(l.label) + "</a></td><td>" + esc(l.id || "") +
+          '</td><td class="num">' + esc(l.citations) + '</td><td class="num">' + esc(l.h) + "</td></tr>";
       }).join("");
     }
+    var op = byId("other-profiles");
+    if (op) {
+      op.innerHTML = S.person.links.filter(function (l) { return l.citations == null; }).map(function (l) {
+        return '<li><a href="' + esc(l.url) + '" rel="noopener">' + esc(l.label) + '</a> <span class="muted">' + esc(l.id || "") + "</span></li>";
+      }).join("");
+    }
+    var md = byId("metrics-date");
+    if (md) md.textContent = S.person.metricsDate || "";
   }
 
   /* ---------- teaching page ---------- */
@@ -384,6 +393,13 @@
     if (ev) {
       ev.innerHTML = S.events.map(function (e) {
         return "<tr><td>" + esc(e.name) + '</td><td class="nowrap">' + esc(e.date) + "</td><td>" + esc(e.role) + "</td></tr>";
+      }).join("");
+    }
+    var gl = byId("gallery");
+    if (gl && S.gallery) {
+      gl.innerHTML = S.gallery.map(function (g) {
+        return '<figure><a href="' + esc(g.src) + '"><img src="' + esc(g.src) + '" alt="' + esc(g.caption) + '" loading="lazy" decoding="async"></a><figcaption>' +
+          esc(g.caption) + "</figcaption></figure>";
       }).join("");
     }
     var sy = byId("systems");
