@@ -233,13 +233,18 @@ window.SITE = {
   ],
 
   fundedProjects: [
-    { title: "Extracting information from social-media Arabic text", number: "2017/01/7773", from: "June 2017", to: "Ongoing" },
+    { title: "Next-generation data-driven economic systems: from machine learning to metaverse-enabled intelligence", number: "2026/01/45452", from: "January 2026", to: "Ongoing" },
+    { title: "Applied algorithms for intelligent data analysis", number: "2025/01/34383", from: "January 2023", to: "Ongoing" },
+    { title: "A novel approach in big data analysis", number: "2025/01/32778", from: "May 2025", to: "August 2026" },
+    { title: "Novel algorithms and approaches for developing automated systems, with various case studies", number: "2023/01/27019", from: "January 2023", to: "December 2024" },
+    { title: "Extracting information from social-media Arabic text", number: "2017/01/7773", from: "June 2017", to: "June 2019" },
     { title: "Topic extraction and analysis: Arabic text", number: "2015/01/3855", from: "June 2015", to: "June 2018" },
     { title: "Educational data mining: PSAU as a case study", number: "2015/01/3913", from: "June 2015", to: "June 2016" },
     { title: "Exploring the Holy Quran", number: "109/T/33", from: "June 2014", to: "June 2015" }
   ],
 
   phdSupervision: [
+    { student: "Waleed Alsulaiteen", role: "Main supervisor", title: "Quantifying the security value of digital twins for adaptive deep learning based cyber defense in Industry 5.0 UAV systems", institution: "Prince Sattam bin Abdulaziz University, Saudi Arabia", year: "In progress" },
     { student: "Mazahir Abugroun", role: "Main supervisor", title: "An educational data mining methodology for supporting the decision in Sudanese higher education institutes", institution: "Neelain University, Sudan", year: "2018" },
     { student: "Salah Hassan Malik", role: "Main supervisor", title: "A conceptual model for the implementation of total quality management in the Sudanese electronic solution", institution: "Alzaiem Alazhari University, Sudan", year: "2017" },
     { student: "Yousif Abdel-Malik", role: "Main supervisor", title: "A new model for protecting web applications against SQL injection attacks", institution: "Alzaiem Alazhari University, Sudan", year: "2017" },
@@ -395,7 +400,7 @@ window.SITE = {
 
   leadership: [
     { role: "Head, Department of Computer Science", period: "Feb. 2015 – 2017", where: "College of Computer Engineering & Sciences, Prince Sattam bin Abdulaziz University" },
-    { role: "Dean, Faculty of Computer Science & IT", period: "May 2009 – May 2013", where: "Alzaiem Alazhari University, Khartoum — second founder of the faculty" },
+    { role: "Dean, Faculty of Computer Science & IT", period: "May 2009 – May 2013", where: "Alzaiem Alazhari University, Khartoum — co-founder of the faculty" },
     { role: "Founding Head, Computer Department", period: "Aug. 2001 – 2008", where: "Faculty of Education, University of Hail, Saudi Arabia" },
     { role: "Founding Manager, Computer Center", period: "Aug. 1997 – 1998", where: "Neelain University, Khartoum" },
     { role: "Senior Programmer", period: "1993 – 1996", where: "International University of Africa, Khartoum" },
